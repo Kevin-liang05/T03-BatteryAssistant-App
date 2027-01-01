@@ -3,7 +3,7 @@
 零跑 T03（403km 版）的安卓电池状态查看与记录工具：**零联网、数据只存本机**。
 按 T03 中控 **1280×720 横屏**设计，界面锁定横屏，可装车使用。
 
-> 本仓库只提供 App 说明与安装包下载，**不含源码**。源码为作者私有。
+> 本仓库只提供 App 说明与界面预览，**不含源码，也不托管安装包**。源码为作者私有；安装包改由夸克网盘分发。
 >
 > **v1.2.0 起在零跑 T03 车机上可免 OBD 自动实时读数**：打开 App 即每秒读取车机系统广播，实时显示 SOC、标准续航、整包总电压、挡位、车速、充电状态与电子手刹（实测帧确认）。SOH、总电流、瞬时功率、剩余能量、近期能耗和 124 节逐芯电压**车机不上报**，页面会明确标「未上报」，不拿演示数据冒充。
 >
@@ -11,18 +11,14 @@
 
 ## 下载安装
 
-👉 **[下载最新版 APK](https://github.com/Kevin-liang05/T03-BatteryAssistant-App/releases/latest)**（选 `T03BatteryAssistant-*-release.apk`）
+👉 **安装包已转到夸克网盘分发，GitHub Releases 不再放 APK。** 夸克网盘分享链接：_待补充_
 
 | 文件 | 说明 |
 |---|---|
 | `T03BatteryAssistant-v1.2.0-release.apk` | 正式签名版，约 4.0 MB，**最新**：车机免 OBD 自动实时读取（SOC / 总电压 / 挡位 / 车速 / 充电 / EPB，1 Hz 刷新），可覆盖安装旧版，数据保留 |
 | `T03BatteryAssistant-v1.2.0-debug.apk` | 调试版，约 5.1 MB，仅排障用 |
-| `T03BatteryAssistant-v1.1.1-probe-release.apk` | 探测版正式签名版，约 4.0 MB（老车机桥接修复，无自动实时读数）：修复老车机 WebView（Android 7.1.2 / Chrome 52）下探测插件注入失败的问题，新增直连原生桥，使「车机环境探测」与广播监听真正可用；可覆盖安装旧版，数据保留 |
-| `T03BatteryAssistant-v1.1.1-probe-debug.apk` | 调试版，约 5.1 MB，仅排障用 |
-| `T03BatteryAssistant-v1.1.0-probe-release.apk` | 上一版探测版，约 4.0 MB（老车机上会显示「浏览器环境」降级页，请改用 v1.1.1-probe） |
-| `T03BatteryAssistant-v1.1.0-probe-debug.apk` | 上一版调试版，约 5.1 MB |
-| `T03BatteryAssistant-v1.0.1-release.apk` | 旧版正式签名版，约 3.9 MB |
-| `T03BatteryAssistant-v1.0.1-debug.apk` | 旧版调试版，约 5.0 MB |
+| `T03BatteryAssistant-v1.1.1-probe-release.apk` | 探测版正式签名版，约 4.0 MB（老车机桥接修复，无自动实时读数）；可覆盖安装旧版，数据保留 |
+| `T03BatteryAssistant-v1.0.1-release.apk` | 旧版正式签名版，约 3.9 MB（车机适配修复，纯离线记录） |
 
 ### v1.2.0 实时版怎么用（装车机上）
 
