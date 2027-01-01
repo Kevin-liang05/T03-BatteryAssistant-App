@@ -11,14 +11,15 @@
 
 ## 下载安装
 
-👉 **安装包已转到夸克网盘分发，GitHub Releases 不再放 APK。** 夸克网盘分享链接：_待补充_
+👉 **夸克网盘分享（公开 · 永久有效）：https://pan.quark.cn/s/dd5a86744254**
+
+> GitHub Releases 不再放 APK；点上面链接进入夸克网盘分享页，可看到 `T03BatteryAssistant-v1.2.0-release.apk`（3.9 MB）。匿名打开可预览；下载时夸克可能要求登录账号或打开夸克 App / 客户端。
 
 | 文件 | 说明 |
 |---|---|
-| `T03BatteryAssistant-v1.2.0-release.apk` | 正式签名版，约 4.0 MB，**最新**：车机免 OBD 自动实时读取（SOC / 总电压 / 挡位 / 车速 / 充电 / EPB，1 Hz 刷新），可覆盖安装旧版，数据保留 |
-| `T03BatteryAssistant-v1.2.0-debug.apk` | 调试版，约 5.1 MB，仅排障用 |
-| `T03BatteryAssistant-v1.1.1-probe-release.apk` | 探测版正式签名版，约 4.0 MB（老车机桥接修复，无自动实时读数）；可覆盖安装旧版，数据保留 |
-| `T03BatteryAssistant-v1.0.1-release.apk` | 旧版正式签名版，约 3.9 MB（车机适配修复，纯离线记录） |
+| `T03BatteryAssistant-v1.2.0-release.apk` | 正式签名版，约 4.0 MB，**最新**（分享链接内）：车机免 OBD 自动实时读取（SOC / 总电压 / 挡位 / 车速 / 充电 / EPB，1 Hz 刷新），可覆盖安装旧版，数据保留 |
+| `T03BatteryAssistant-v1.2.0-debug.apk` | 调试版，约 5.1 MB，仅排障用（在我的夸克网盘「夸克上传文件」目录，不在公开分享内） |
+| `T03BatteryAssistant-v1.1.1-probe-release.apk` / `v1.1.0-probe-release.apk` | 历史探测版（无自动实时读数），仅存档在我的夸克网盘「夸克上传文件」目录 |
 
 ### v1.2.0 实时版怎么用（装车机上）
 
